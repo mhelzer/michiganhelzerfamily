@@ -46,15 +46,13 @@ header h1 {
 
 .heritage-emblem {
     display: block;
-    width: 150px;
+    width: 200px;
     max-width: 65%;
     height: auto;
     margin: 0 auto 25px;
 }
 
-header#home .heritage-emblem {
-    width: 220px;
-}
+
 
 .subtitle {
     color: var(--gold);
@@ -259,3 +257,4 @@ footer p {
         padding: 20px;
     }
 }
+
