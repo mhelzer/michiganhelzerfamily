@@ -1,7 +1,7 @@
 ﻿/*
     Michigan Helzer Family
     Centralized Navigation
-    Version 1.3
+    Version 1.5
 */
 
 const navigationLinks = [
@@ -12,6 +12,7 @@ const navigationLinks = [
     { label: "Life in Norka", url: "life-in-norka.html" },
     { label: "Journey to America", url: "journey-to-america.html" },
     { label: "The Michigan Years", url: "michigan-years.html" },
+    { label: "Family Genealogy", url: "family-genealogy.html" },
     { label: "Our Vision", url: "index.html#vision" },
     { label: "Research", url: "index.html#research" }
 ];
@@ -48,5 +49,6 @@ function buildNavigation() {
 
 document.addEventListener("DOMContentLoaded", buildNavigation);
 window.addEventListener("hashchange", buildNavigation);
+
 
 
