@@ -1,6 +1,6 @@
-﻿/* Michigan Helzer Family
+/* Michigan Helzer Family
    Master Stylesheet
-   Version 1.3
+   Version 1.6
    Established December 2026
 */
 
@@ -258,3 +258,60 @@ footer p {
     }
 }
 
+
+/* FAMILY GENEALOGY — version 1.6 */
+.lead {font-size:clamp(18px,2.2vw,21px);line-height:1.75;}
+.record-qualification, .private-generation {font-size:15px;color:#655746;line-height:1.6;}
+.heritage-button {display:inline-block;background:var(--brown);color:var(--cream);text-decoration:none;padding:10px 22px;border:1px solid var(--brown);font-size:17px;font-weight:bold;line-height:1.5;}
+.heritage-button:hover {background:#54452f;}
+.lineage {background:var(--paper);border:1px solid var(--gold);border-top:4px solid var(--antique-gold);padding:30px clamp(12px,4vw,45px);margin-top:24px;}
+.generation {text-align:center;max-width:760px;margin:auto;}
+.generation h3 {font-size:17px;font-weight:normal;font-style:italic;color:#655746;margin:0 0 12px;}
+.couple {display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);align-items:center;}
+.couple-bond {height:2px;background:var(--antique-gold);}
+.person-card {display:flex;align-items:center;flex-wrap:wrap;gap:12px;border:1px solid var(--gold);border-left:4px solid var(--antique-gold);background:var(--paper);color:var(--brown);text-decoration:none;text-align:left;padding:15px 13px;min-width:0;min-height:100px;transition:background .15s,border-color .15s;}
+.person-card:hover {background:var(--cream);border-color:var(--antique-gold);}
+.person-monogram {width:42px;height:42px;flex:0 0 42px;background:var(--light-parchment);color:var(--brown);border:1px solid var(--gold);display:grid;place-items:center;border-radius:50%;font-size:18px;}
+.person-detail {display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.35;}
+.person-detail strong {font-size:18px;overflow-wrap:anywhere;}
+.person-detail span {color:#655746;font-size:15px;margin-top:5px;}
+.person-open {flex:0 0 100%;color:#73552c;font-size:14px;line-height:1.35;text-decoration:underline;padding-left:54px;}
+.descendant-connector {width:2px;height:34px;background:var(--antique-gold);margin:0 auto 9px;}
+.private-generation {text-align:center;margin:24px 0 0;}
+.branch-grid,.chapter-grid,.relationship-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:16px;}
+.chapter-link {display:block;text-decoration:none;padding:25px;background:var(--paper);border:1px solid var(--gold);border-top:4px solid var(--antique-gold);color:var(--brown);}
+.chapter-link:hover {background:var(--cream);}
+.chapter-link>span {font-size:15px;color:#655746;}
+.chapter-link strong {display:block;font-size:23px;line-height:1.3;margin:5px 0;}
+.chapter-link p {margin-bottom:0;font-size:17px;}
+.profile-hero .eyebrow {font-size:16px;font-style:italic;color:#655746;margin:0 0 10px;}
+.profile-hero .life-dates {font-size:23px;margin:0;}
+.breadcrumb {margin-top:0;color:#655746;font-size:15px;}
+.relationship-grid>div {background:var(--paper);border:1px solid var(--gold);padding:18px;}
+.relationship-grid h3 {font-size:18px;margin:0;}
+.relationship-grid ul {padding-left:20px;margin:8px 0 0;}
+.evidence-timeline {list-style:none;margin:22px 0;padding:0 0 0 22px;border-left:2px solid var(--gold);}
+.evidence-timeline>li {position:relative;padding:0 0 25px 5px;}
+.evidence-timeline>li:last-child {padding-bottom:0;}
+.evidence-timeline>li:before {content:"";position:absolute;left:-28px;top:9px;border:2px solid var(--parchment);width:12px;height:12px;background:var(--antique-gold);border-radius:50%;}
+.evidence-timeline h3 {font-size:22px;line-height:1.35;margin:0 0 8px;}
+.evidence-timeline p {margin:0 0 10px;}
+.source-ref {font-size:14px;white-space:nowrap;}
+.source-list {padding-left:24px;}
+.source-list li {margin:0 0 14px;overflow-wrap:anywhere;}
+.source-list li:target {background:var(--light-parchment);outline:2px solid var(--gold);outline-offset:4px;}
+.journey-facts {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:1px;background:var(--gold);border:1px solid var(--gold);margin:20px 0;}
+.journey-facts>div {display:flex;flex-direction:column;padding:18px;gap:3px;background:var(--paper);line-height:1.4;}
+.journey-facts span {font-size:15px;color:#655746;}
+.journey-facts strong {font-size:20px;}
+.table-wrap {width:100%;overflow-x:auto;}
+.evidence-table {width:100%;border-collapse:collapse;background:var(--paper);text-align:left;}
+.evidence-table th,.evidence-table td {border:1px solid var(--gold);padding:12px;vertical-align:top;}
+.evidence-table th {background:var(--light-parchment);}
+.family-home-feature {display:grid;grid-template-columns: 1.65fr 1fr;align-items:center;gap:24px;background:var(--paper);padding:25px;border:1px solid var(--gold);border-top:4px solid var(--antique-gold);}
+.family-home-feature h2 {margin:0;}
+.feature-route {display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;color:#655746;border-left:1px solid var(--gold);padding:8px;}
+.feature-route p {margin:0;font-size:17px;line-height:1.35;}
+.feature-route span {height:19px;width:1px;background:var(--antique-gold);margin:5px;}
+@media(max-width:600px){.lineage{padding:20px 10px;}.couple{grid-template-columns:minmax(0,1fr) 10px minmax(0,1fr);}.person-card{padding:10px 8px;gap:5px;min-height:122px;}.person-monogram{width:27px;height:27px;flex-basis:27px;font-size:13px;}.person-detail{flex-basis:100%;}.person-detail strong{font-size:16px;}.person-detail span{font-size:14px;}.person-open{padding-left:0;font-size:13px;}.family-home-feature{grid-template-columns:1fr;padding:20px;}.feature-route{border-left:0;border-top:1px solid var(--gold);padding-top:18px;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.person-card{transition:none;}}

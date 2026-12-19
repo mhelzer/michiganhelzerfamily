@@ -1,7 +1,7 @@
-﻿/*
+/*
     Michigan Helzer Family
     Centralized Navigation
-    Version 1.5
+    Version 1.6
 */
 
 const navigationLinks = [
@@ -37,7 +37,8 @@ function buildNavigation() {
         link.href = item.url;
         link.textContent = item.label;
 
-        if (item.url === currentPage + currentHash) {
+        if (item.url === currentPage + currentHash ||
+            (item.url === "family-genealogy.html" && /^person-.+\.html$/.test(currentPage))) {
             link.setAttribute("aria-current", "page");
         }
 
